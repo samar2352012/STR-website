@@ -1,0 +1,10 @@
+function scrollToSection() {
+    document.getElementById("services").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function submitForm() {
+    alert("Thank you! We will contact you soon.");
+    return false;
+}

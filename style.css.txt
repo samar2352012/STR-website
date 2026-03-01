@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background-color: #0b1c39; /* Navy Blue */
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #ff7a00; /* Orange */
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(11,28,57,0.8), rgba(11,28,57,0.8)),
+    url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #ff7a00;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero button:hover {
+    background-color: #e56d00;
+}
+
+/* Services */
+.services {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.services h2 {
+    margin-bottom: 40px;
+    color: #0b1c39;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.service-box {
+    background: #f4f6fa;
+    padding: 30px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    background-color: #ff7a00;
+    color: white;
+}
+
+/* About */
+.about {
+    padding: 60px 50px;
+    background-color: #0b1c39;
+    color: white;
+}
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Contact */
+.contact {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input, .contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+.contact button {
+    background-color: #0b1c39;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #ff7a00;
+}
+
+footer {
+    background-color: #0b1c39;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
